@@ -1,83 +1,53 @@
-# 👋 Hi, I'm Iris Lin 
+# Hi, I'm Iris Lin (林彩婷) 👋
 
-## 🚀 AI Workflow Engineer & Data Analyst
+**Applied AI Engineer · Python / FastAPI · LLM workflows & automation**
+统计学背景(2026 届)· 做能跑、能演示、能评估的 AI 应用
 
-我专注于用AI技术构建自动化工作流，解决复杂的业务问题。擅长数据采集、处理分析和系统集成，致力于通过技术提升业务效率。
+📍 Guangdong, China · 🌏 Open to remote / full-time / contract
+✉️ l13288435197@gmail.com
 
-### 💡 技术栈
+---
 
-- **编程语言**: Python (精通) | JavaScript/TypeScript (熟练)
-- **后端技术**: FastAPI | Node.js | PostgreSQL | MongoDB | Redis
-- **AI技术**: Dify | OpenAI API | LangChain | n8n | Claude API
-- **数据技术**: Pandas | NumPy | 数据清洗 | 可视化 | Power BI
-- **工具链**: Git | Docker | Cursor | GitHub Copilot | RPA
+## What I build / 我做什么
 
-### 🎯 专业方向
+I connect LLMs with real business data and workflows, and keep a human in the loop for anything that matters (prices, outreach, approvals).
+把大模型接进真实业务数据和流程,涉及价格、外联、审批的环节保留人工确认。
 
-- **AI Agent开发**: 构建智能化工作流和自动化系统
-- **数据处理**: 多源数据采集、清洗、分析和可视化
-- **系统集成**: 跨平台API对接和业务流程自动化
-- **效率优化**: 用技术手段提升业务流程效率
+## Projects / 项目
 
-### 🏆 核心项目
+### 🧠 [Heal Companion](https://github.com/Iris-Lin-Automation/heal-companion) — long-term memory AI companion
+Python · FastAPI · Pydantic · React · OpenAI-compatible API
+- Structured long-term memory (identity, preference, people, events, commitments, emotion patterns, boundaries), kept separate from chat history
+- Memory dedupe/merge and preference-weight accumulation
+- OpenAI-compatible streaming API + React chat UI showing memories
 
-#### 🤖 AI Agent Systems
+### 🧪 Generative UI Playground — LLM workflow with evaluation
+Next.js · TypeScript · Zod · [Live demo](https://glassportal-genui.apps.grok.bot/)
+- Multi-step LLM workflow: intent parsing → structured generation → validation → critique → automated fix
+- Zod-validated structured output, allowlisted component registry
+- **22-case evaluation dataset**, six-dimension scoring, dashboard, JSON/CSV export
+- Clearly labelled sample/fixture fallback when no API key is available
 
-- **Remote Work Radar**: n8n + PostgreSQL + LLM 自动化岗位筛选系统
-  - 日均处理1000+岗位信息，智能匹配准确率95%
-  - 解决海外远程岗位信息过载问题
-  - 支持10+数据源自动聚合和去重
-- **B2B智能获客**: Dify + Hunter.io 全闭环获客系统
-  - 自动化数据采集→清洗→LLM处理→批量开发信生成
-  - 提升销售线索获取效率300%
-  - 实现个性化商务开发信批量生成
+### 🚪 [GlassPortal](https://github.com/Iris-Lin-Automation/glassportal) — B2B client delivery portal
+Next.js · TypeScript · Notion API · Upstash Redis · Webhooks · [Live](https://glassportal.vercel.app)
+- Turns Notion content into branded client portals; password protection, sync endpoint, payment webhook, usage tracking, PDF export
 
-#### 📊 Data Processing Pipelines
+### 📈 [Qianchuan Assistant](https://github.com/Iris-Lin-Automation/qianchuan-assistant) — e-commerce reporting automation
+Python · Pandas · Feishu Webhook
+- Excel → cleaned data → GMV / ROI / CPA metrics → scheduled daily reports pushed as Feishu cards
 
-- **医疗市场分析**: 医疗器械市场预测模型
-  - 构建市场渗透预测模型，准确率达92%
-  - 开发自动化数据分析流程，提升工作效率300%
-  - 制作价格区间热力图等可视化材料
-- **跨境贸易数据**: 跨境贸易公司数据运营系统
-  - 处理数万笔订单数据，错误率降低85%
-  - 建立自动化台账系统，查询效率提升400%
-  - 实现"三单一致"自动核对
+### ✉️ [B2B Lead Generation](https://github.com/Iris-Lin-Automation/b2b-lead-generation) — AI-assisted outreach drafts
+Python · Pandas · DeepSeek API
+- Rule-based lead filtering + LLM-generated personalized messages, exported to Excel for **human review** before sending
 
-#### 🛠️ Automation Tools
+### 🌐 [Global Traffic Growth AI Toolkit](https://github.com/Iris-Lin-Automation/Global-Traffic-Growth-AI-Marketing-Toolkit)
+Python · Dify · LLM APIs
+- Multi-source market information pipeline (Reddit / KOL / Shopify trends) with structured JSON outputs
 
-- **千川经营助手**: 电商投放数据自动化+飞书日报
-  - 全自动化数据处理，节省80%人工时间
-  - 模块化系统设计，支持灵活扩展
-  - 提供用户友好的GUI界面
-- **商业数据看板**: Power BI + Python 数据可视化
-  - 实时数据监控面板，支持多维度分析
-  - 异常检测系统，准确率达98%
-  - 支持合同、账单与缴费信息关联分析
+---
 
-### 📈 技术亮点
+## Tech / 技术栈
+`Python` `FastAPI` `Pandas` `SQL` · `TypeScript` `React` `Next.js` · `LLM APIs (DeepSeek, OpenAI-compatible)` `Dify` `Zod` · `Redis` `Docker` `Git` `Vercel`
 
-- **AI编程工具**: 熟练使用Cursor、GitHub Copilot，通过Vibe Coding提升开发效率40%
-- **异步协作**: 擅长远程工作，支持跨时区协作，书面英文沟通能力强
-- **全栈开发**: 独立完成从需求分析到上线交付的全流程项目
-- **业务理解**: 具备商业数据分析能力，能将技术方案与业务需求结合
-
-### 🌍 工作模式
-
-- **远程工作**: 支持异步沟通，无需实时视频会议
-- **跨时区协作**: 适应全球化团队工作节奏
-- **高效执行**: 能独立完成项目从0到1的全过程
-
-### 📚 持续学习
-
-- 关注AI技术发展趋势，主动学习新工具和框架
-- 参与开源项目，贡献代码和文档
-- 技术博客分享，记录技术心得和项目经验
-
-***
-
-📧 **联系方式**: \[15089545771\@163.com] |  🌐&#x20;
-
-🔗 **查看更多项目**: [projects/](projects/)
-
-***
-
+## Contact / 联系
+Email: l13288435197@gmail.com — happy to share a short demo or do a small trial task.
