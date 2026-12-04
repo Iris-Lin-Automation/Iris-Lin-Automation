@@ -1,7 +1,6 @@
 # Hi, I'm Iris Lin (林彩婷) 👋
 
-**Applied AI Engineer · Python / FastAPI · LLM workflows & automation**
-统计学背景(2026 届)· 做能跑、能演示、能评估的 AI 应用
+**Applied AI Engineer · Python / FastAPI · LLM workflows & automation**)· 做能跑、能演示、能评估的 AI 应用
 
 📍 Guangdong, China · 🌏 Open to remote / full-time / contract
 ✉️ l13288435197@gmail.com
