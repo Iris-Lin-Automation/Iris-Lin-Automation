@@ -33,6 +33,26 @@
 
 [Live Workbench](https://novaflow-desk.vercel.app/workbench) · [Landing](https://nova-flow-dusky.vercel.app) · [Source Code](https://github.com/Iris-Lin-Automation/nova-flow)
 
+#### Case Demo · 经营报表自动运行
+
+<a href="https://nova-flow-dusky.vercel.app/demo/report">
+  <img src="./assets/report-automation-demo-poster.jpg" alt="经营报表自动运行演示视频预览" width="820" />
+</a>
+
+在飞书里说一句「处理 5 月经营报表」，数据拉取、口径计算、Excel 回写自动完成，人只看结果。
+
+**痛点**
+- 经营数据散落在多张表里，每月靠人往模板里拼，口径一变就要全链路重算
+- 出表慢、责任难追，老板要数字时还在等 Excel
+- 算完还要截图发群，文件版本多、对不上号
+
+**能做什么**
+1. **飞书里直接下指令** — 对 Agent 说「帮我处理 5 月经营报表」，系统自动拉数、对齐口径、跑计算。
+2. **脚本执行可授权** — 跑批过程可见：允许一次 / 本会话 / 始终 / 拒绝，关键步骤人来点头。
+3. **结果回写到桌面和会话** — 完成后推送收入、环比、净利率等摘要，并把 Excel 发回飞书。
+
+[▶ 打开演示页看视频](https://nova-flow-dusky.vercel.app/demo/report) · [直接播放 MP4](https://nova-flow-dusky.vercel.app/videos/report-automation-demo.mp4) · [仓库内视频文件](./assets/report-automation-demo.mp4)
+
 ---
 
 ### Heal Companion — AI Memory System
@@ -70,18 +90,26 @@
 
 <img src="./assets/qianchuan-feishu-daily.png" alt="千川飞书经营日报卡片" width="820" />
 
+<a href="https://nova-flow-dusky.vercel.app/demo/qianchuan">
+  <img src="./assets/qianchuan-dashboard-demo-poster.jpg" alt="千川 / 抖店经营仪表盘演示视频预览" width="820" />
+</a>
+
+千川 / 抖店经营仪表盘，晨报直接进飞书。  
 电商数据清洗、ROI 指标计算、日报生成与飞书自动化推送。
 
-**核心功能**
-- Excel / RPA 导出数据清洗与指标计算（GMV / ROI / CPA）
-- 飞书交互式经营日报卡片推送
-- GUI 控制台 + 定时任务 / 影刀对接
+**痛点**
+- 每天早上要登好几个后台：抖店看 GMV / 订单 / 退款率，千川看消耗 / ROI
+- 再导表、Excel 算指标、截图发老板——数据还经常滞后
+- 多店铺一开，手工汇总更累，真正该盯的异常反而被淹没
+
+**能做什么**
+1. **自动抓数汇总** — 每天早上自动汇总店铺经营与广告消耗，不用再逐个后台导出。
+2. **异常诊断提醒** — 自动对比：哪家店下滑、哪个计划 ROI 低、哪个品退款异常、今天该优先盯什么。
+3. **飞书一键推送** — 结构化日报 / 周报自动发到飞书群，打开消息就能看全局。
 
 **技术栈：** Python · Pandas · Feishu Webhook · RPA（影刀）
 
-**Source Code Only**（本地 / 客户交付型工具，无独立在线 Demo）
-
-[Source Code](https://github.com/Iris-Lin-Automation/qianchuan-assistant)
+[▶ 打开演示页看视频](https://nova-flow-dusky.vercel.app/demo/qianchuan) · [直接播放 MP4](https://nova-flow-dusky.vercel.app/videos/feishu-ops-dashboard.mp4) · [Source Code](https://github.com/Iris-Lin-Automation/qianchuan-assistant)
 
 ---
 
